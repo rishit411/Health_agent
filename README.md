@@ -1,8 +1,5 @@
 # AI Health & Fitness Planner Agent 🏋️‍♂️
 
-### 🎓 FREE Step-by-Step Tutorial 
-**👉 [Click here to follow our complete step-by-step tutorial](https://www.theunwindai.com/p/build-a-personal-health-and-fitness-ai-agent-using-google-gemini) and learn how to build this from scratch with detailed code walkthroughs, explanations, and best practices.**
-
 The **AI Health & Fitness Planner** is a personalized health and fitness Agent powered by Agno AI Agent framework. This app generates tailored dietary and fitness plans based on user inputs such as age, weight, height, activity level, dietary preferences, and fitness goals.
 
 ## Features
@@ -38,17 +35,13 @@ Ensure these dependencies are installed via the `requirements.txt` file accordin
 Follow the steps below to set up and run the application:
 Before anything else, Please get a free Gemini API Key provided by Google AI here: https://aistudio.google.com/apikey
 
-1. **Clone the Repository**:
-   ```bash
-   git clone https://github.com/Shubhamsaboo/awesome-llm-apps.git
-   cd advanced_ai_agents/single_agent_apps/ai_health_fitness_agent
    ```
 
-2. **Install the dependencies**
+ **Install the dependencies**
     ```bash
     pip install -r requirements.txt
     ```
-3. **Run the Streamlit app**
+ **Run the Streamlit app**
     ```bash
     streamlit run health_agent.py
     ```
